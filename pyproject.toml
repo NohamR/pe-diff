@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pe-diff"
+version = "0.1.0"
+description = "A command-line tool for visual instruction-level differences between PE binaries (.exe/.dll)."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "capstone>=5.0.7",
+    "lief>=0.17.6",
+]
+
+[project.scripts]
+pe-diff = "pe_diff.cli:main"
+
+[tool.setuptools]
+packages = ["pe_diff"]
+
+[dependency-groups]
+dev = [
+    "pylint>=4.0.5",
+    "ruff>=0.15.13",
+]

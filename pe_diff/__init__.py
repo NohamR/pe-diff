@@ -1,0 +1,1 @@
+"""PE binary diff tool."""
